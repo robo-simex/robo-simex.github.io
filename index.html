@@ -3,21 +3,32 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>SimEX — Simulation-Integrated Robotics AutoResearch</title>
+  <title>SimEX — Simulation-Integrated Robotics AutoResearch | ICLR 2027</title>
   <meta name="description" content="SimEX lets coding agents acquire physical robot capabilities by experimenting in simulation first, then adapting to the real robot in a handful of trials.">
-  <meta property="og:title" content="SimEX: Simulation-Integrated Robotics AutoResearch">
+  <meta name="citation_title" content="SimEX: Simulation-Integrated Robotics AutoResearch">
+  <meta name="citation_author" content="Jiaheng Hu">
+  <meta name="citation_author" content="Roberto Martín-Martín">
+  <meta name="citation_author" content="Peter Stone">
+  <meta name="citation_author" content="Rocky Duan">
+  <meta name="citation_author" content="Zhenyu Jiang">
+  <meta name="citation_author" content="Guanya Shi">
+  <meta name="citation_conference_title" content="International Conference on Learning Representations">
+  <meta name="citation_publication_date" content="2027">
+  <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2609.38982">
+  <meta property="og:title" content="SimEX: Simulation-Integrated Robotics AutoResearch | ICLR 2027">
   <meta property="og:description" content="Coding agents build a robot toolbox through open-ended simulated experimentation, then repair it on the real robot with about ten minutes of interaction.">
-  <meta property="og:image" content="assets/figures/website_image.png">
+  <meta property="og:image" content="https://robo-simex.github.io/assets/figures/website_image.png">
   <link rel="preload" href="assets/fonts/cormorant-garamond-normal-500-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/libre-baskerville-normal-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/ibm-plex-mono-normal-400-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=20261018-6">
+  <link rel="preload" href="assets/fonts/ibm-plex-mono-normal-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css?v=20261219-5">
 </head>
-<body>
+<body id="top">
 
 <nav class="site-nav" aria-label="Page sections">
   <div class="container nav-inner">
-    <span class="nav-brand">SimEX</span>
+    <a class="nav-brand" href="#top">SimEX</a>
     <div class="nav-links">
       <a class="nav-link" href="#real-world">Real-World Results</a>
       <a class="nav-link" href="#emergent">Emergent Behaviors</a>
@@ -28,11 +39,30 @@
 </nav>
 
 <header class="hero">
-  <div class="container hero-inner">
-    <h1 class="paper-title">
-      <span class="title-line">SimEX: Simulation-Integrated Robotics AutoResearch</span>
-      <span class="title-sub">Coding agents that learn to control real robots by experimenting in simulation first</span>
-    </h1>
+  <div class="container container--wide">
+    <h1 class="paper-title">SimEX: Simulation-Integrated Robotics AutoResearch</h1>
+    <p class="paper-venue">ICLR 2027</p>
+    <p class="paper-authors">
+      <a href="https://jiahenghu.github.io/">Jiaheng Hu<sup>1,2,*</sup></a>
+      <a href="https://robertomartinmartin.com/">Roberto Martín-Martín<sup>2</sup></a>
+      <a href="https://www.cs.utexas.edu/~pstone/">Peter Stone<sup>2</sup></a>
+      <a href="https://www.amazon.science/author/rocky-duan">Rocky Duan<sup>1</sup></a>
+      <a href="https://zhenyujiang.me/">Zhenyu Jiang<sup>1,†</sup></a>
+      <a href="https://www.gshi.me/">Guanya Shi<sup>1,3,†</sup></a>
+    </p>
+    <p class="paper-affiliations">
+      <span><sup>1</sup>Amazon FAR (Frontier AI &amp; Robotics)</span>
+      <span><sup>2</sup>The University of Texas at Austin</span>
+      <span><sup>3</sup>Carnegie Mellon University</span>
+    </p>
+    <p class="paper-notes">
+      <span><sup>*</sup>Work done during an internship at Amazon FAR</span>
+      <span><sup>†</sup>Amazon FAR team co-leads</span>
+    </p>
+    <p class="paper-links">
+      <a href="https://arxiv.org/abs/2609.38982">Paper</a>
+      <a href="#citation">BibTeX</a>
+    </p>
   </div>
 </header>
 
@@ -1230,7 +1260,20 @@ _report(&quot;final&quot;)</code></pre>
   </div>
 </section>
 
-<footer><div class="container"></div></footer>
+<hr class="section-divider">
+
+<section id="citation" class="section">
+  <div class="container container--wide">
+    <h2>Citation</h2>
+    <pre><code>@inproceedings{hu2027simex,
+      title={SimEX: Simulation-Integrated Robotics AutoResearch},
+      author={Jiaheng Hu and Roberto Martin-Martin and Peter Stone and Rocky Duan and Zhenyu Jiang and Guanya Shi},
+      booktitle={International Conference on Learning Representations (ICLR)},
+      year={2027}
+}</code></pre>
+    <a class="back-to-top" href="#top">Back to top</a>
+  </div>
+</section>
 
 <script>
 const SIM_TASKS = {
